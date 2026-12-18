@@ -78,8 +78,13 @@ build/
 *.log
 *.scc
 *.pdn
-*.jpg
 *.txt
+*.tcn
+*.rar
+*.zip
+*.7z
+*.obj
+*.jpg
 
 # Visual C++ cache files
 ipch/
